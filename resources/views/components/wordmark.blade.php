@@ -1,0 +1,2 @@
+{{-- Logo teks "acneLens". Ukuran bisa diganti lewat atribut class. --}}
+<span class="font-semibold tracking-[-0.03em] {{ $attributes->get('class', 'text-[24px] sm:text-[26px]') }}">acne<span class="serif-em">Lens</span></span>

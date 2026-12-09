@@ -1,0 +1,2 @@
+{{-- Garis lengkung dekoratif (orisinal), digambar ulang saat masuk viewport. --}}
+<svg viewBox="0 0 200 200" fill="none" {{ $attributes }} aria-hidden="true"><path d="M8 40 C 90 10, 170 50, 160 120 S 110 190, 60 170" stroke="currentColor" stroke-width="1" stroke-linecap="round"></path><path d="M68 162 L 58 171 L 71 176" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"></path></svg>
